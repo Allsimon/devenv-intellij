@@ -45,7 +45,7 @@ jobs:
 
       # The affogato formatter jars, at the revision devenv.lock pins
       - name: Install Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
       - name: Build affogato
         run: |
           nix build "github:Allsimon/affogato/$(jq -r .nodes.affogato.locked.rev devenv.lock)#maven-repo" -o affogato-repo
@@ -92,7 +92,7 @@ jobs:
 
       # The affogato formatter jars, at the revision devenv.lock pins
       - name: Install Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
       - name: Build affogato
         run: |
           nix build "github:Allsimon/affogato/$(jq -r .nodes.affogato.locked.rev devenv.lock)#maven-repo" -o affogato-repo
@@ -143,7 +143,7 @@ jobs:
 
       # The affogato formatter jars, at the revision devenv.lock pins
       - name: Install Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
       - name: Build affogato
         run: |
           nix build "github:Allsimon/affogato/$(jq -r .nodes.affogato.locked.rev devenv.lock)#maven-repo" -o affogato-repo
@@ -244,7 +244,7 @@ jobs:
 
       # The affogato formatter jars, at the revision devenv.lock pins
       - name: Install Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
       - name: Build affogato
         run: |
           nix build "github:Allsimon/affogato/$(jq -r .nodes.affogato.locked.rev devenv.lock)#maven-repo" -o affogato-repo
