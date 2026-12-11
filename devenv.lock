@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795372055,
-        "narHash": "sha256-62UsGslEI1X9cIMAL11ADfVy5HC9ycl6QuVHXTc6SMQ=",
+        "lastModified": 1796477478,
+        "narHash": "sha256-kbzEkormUqektLskboALfWAVw/fM8idZdxg1ghhgxbo=",
         "owner": "Allsimon",
         "repo": "affogato",
-        "rev": "929dcd8ad2930557d1fca6a7f40a0ac32b9d0fac",
+        "rev": "1c90b0c0d34dd84cd9c9983496ba324965b635c1",
         "type": "github"
       },
       "original": {
