@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-14
+
 ### Added
 
 - Update a package to its latest version with affogato's updater: the intentions _Update hello_ and
@@ -14,6 +16,12 @@
 - Tools > Update Nix Packages updates every package of the selection, or of the project.
 - The Nix Packages tool window lists the packages of the project with their version and the latest one,
   with buttons to update them or refresh their hashes.
+
+### Changed
+
+- Formatting Nix files is faster with the updated affogato, and its lint fixes now also cover one-line
+  phases, phases whose quotes share a line with their commands, and missing flags after a comment or in a
+  set on one line.
 
 ## [2.0.0] - 2026-11-20
 
@@ -93,7 +101,8 @@
   `treefmt` of the `devenv.nix` nearest the file is the one that runs, so each module of a project holding
   several is formatted by its own configuration.
 
-[Unreleased]: https://github.com/Allsimon/devenv-intellij/compare/2.0.0...HEAD
+[Unreleased]: https://github.com/Allsimon/devenv-intellij/compare/2.1.0...HEAD
+[2.1.0]: https://github.com/Allsimon/devenv-intellij/compare/2.0.0...2.1.0
 [2.0.0]: https://github.com/Allsimon/devenv-intellij/compare/1.1.0...2.0.0
 [1.1.0]: https://github.com/Allsimon/devenv-intellij/compare/1.0.0...1.1.0
 [1.0.0]: https://github.com/Allsimon/devenv-intellij/commits/1.0.0
